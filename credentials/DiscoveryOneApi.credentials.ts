@@ -16,7 +16,7 @@ export class DiscoveryOneApi implements ICredentialType {
 	icon: Icon = { light: 'file:../icons/discoveryone.svg', dark: 'file:../icons/discoveryone.dark.svg' };
 
 	documentationUrl =
-		'https://github.com/jared-discovery/DiscoveryN8n?tab=readme-ov-file#credentials';
+		'https://github.com/Discovery-Systems/DiscoveryN8n?tab=readme-ov-file#credentials';
 
 	properties: INodeProperties[] = [
 		{

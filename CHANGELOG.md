@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The repository moved to github.com/Discovery-Systems/DiscoveryN8n on 2026-12-10. The package's repository and
+  homepage, and the nodes' documentation links, point there. Before the next version is staged, its npm trusted
+  publisher has to name that repository too, or the publish is refused.
+
 ## 0.1.3
 
 - Released through npm's staged publishing: each version is staged by GitHub Actions, with its provenance, and goes
